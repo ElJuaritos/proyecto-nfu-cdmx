@@ -1,0 +1,4 @@
+modo,descripcion,llantas_hora,t_hora
+A1_pretrituracion,"Sin criba ni imán: trozos grandes con acero (cementera acepta chip grueso)",1350,27.0
+A2_criba_directa,"Criba de 50 mm + imán, una pasada: chip homogéneo sin acero",750,15.0
+B_doble_pasada,"Pretritura y repasa con criba: chip fino de 2 pulgadas obligatorio",482,9.64

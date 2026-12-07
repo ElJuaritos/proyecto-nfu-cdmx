@@ -1,0 +1,12 @@
+categoria,rubro,tipo_gasto,frecuencia,costo_mensual_mxn,escala_con_horas,nota
+Insumos y lubricantes,Diésel,Variable,Diario,150000,si,"Se supone 4,800 L/mes (160 h x 30 L/h); los $150,000 implican ~$31.25/L"
+Insumos y lubricantes,Aceite de motor,Variable,Por horas (cada 250-500 h),8000,si,Incluye filtro de aceite prorrateado al mes
+Insumos y lubricantes,Anticongelante / refrigerante,Variable,Mensual / por cambio,800,si,Reposición y top-ups
+Insumos y lubricantes,Lubricante / grasa para engrase general,Variable,Semanal,1500,si,"Chumaceras, bisagras, pasadores"
+Insumos y lubricantes,Líquido de frenos,Variable,Por cambio (anual aprox.),300,si,Captura recortada: puede haber filas entre grasa y líquido de frenos
+Refacciones de desgaste,Cuchillas y contracuchillas del rotor,Variable,Según horas / dureza del material,15000,si,
+Refacciones de desgaste,"Filtros (aire, aceite, combustible, hidráulico)",Variable,Por horas de servicio,4500,si,
+Refacciones de desgaste,Aceite hidráulico,Variable,Por cambio (semestral/anual),8000,si,Captura recortada: puede haber filas entre aceite hidráulico y herramienta
+Refacciones de desgaste,Herramienta,Fijo,Mensual,1200,no,Reposición de herramienta
+Mano de obra y soporte técnico,Operador,Variable,Mensual,20000,no,
+Mano de obra y soporte técnico,Ayudante,Fijo,Anual,12000,no,"Supuesto: $12,000 mensuales (la tabla original decía frecuencia Anual)"

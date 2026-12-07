@@ -1,0 +1,385 @@
+anio,alcaldia,clase,vehiculos,vehiculos_bajo,vehiculos_alto,nfu_piezas,nfu_toneladas,nfu_piezas_bajo,nfu_toneladas_bajo,nfu_piezas_alto,nfu_toneladas_alto,modelo
+2025,Azcapotzalco,automoviles,303428.0,303428.0,303428.0,242742.4,4854.8,242742.4,4854.8,242742.4,4854.8,Gradient Boosting
+2025,Azcapotzalco,camiones_carga,4445.0,4445.0,4445.0,5334.0,320.0,5334.0,320.0,5334.0,320.0,Gradient Boosting
+2025,Azcapotzalco,camiones_pasajeros,1468.0,1468.0,1468.0,1761.6,105.7,1761.6,105.7,1761.6,105.7,Gradient Boosting
+2025,Azcapotzalco,motocicletas,36154.0,36154.0,36154.0,14461.6,144.6,14461.6,144.6,14461.6,144.6,Gradient Boosting
+2025,Benito Juárez,automoviles,507009.0,507009.0,507009.0,405607.2,8112.1,405607.2,8112.1,405607.2,8112.1,Gradient Boosting
+2025,Benito Juárez,camiones_carga,6456.0,6456.0,6456.0,7747.2,464.8,7747.2,464.8,7747.2,464.8,Gradient Boosting
+2025,Benito Juárez,camiones_pasajeros,785.0,785.0,785.0,942.0,56.5,942.0,56.5,942.0,56.5,Gradient Boosting
+2025,Benito Juárez,motocicletas,76383.0,76383.0,76383.0,30553.2,305.5,30553.2,305.5,30553.2,305.5,Gradient Boosting
+2025,Coyoacán,automoviles,498020.0,498020.0,498020.0,398416.0,7968.3,398416.0,7968.3,398416.0,7968.3,Gradient Boosting
+2025,Coyoacán,camiones_carga,3624.0,3624.0,3624.0,4348.8,260.9,4348.8,260.9,4348.8,260.9,Gradient Boosting
+2025,Coyoacán,camiones_pasajeros,1818.0,1818.0,1818.0,2181.6,130.9,2181.6,130.9,2181.6,130.9,Gradient Boosting
+2025,Coyoacán,motocicletas,55664.0,55664.0,55664.0,22265.6,222.7,22265.6,222.7,22265.6,222.7,Gradient Boosting
+2025,Cuajimalpa de Morelos,automoviles,151550.0,151550.0,151550.0,121240.0,2424.8,121240.0,2424.8,121240.0,2424.8,Gradient Boosting
+2025,Cuajimalpa de Morelos,camiones_carga,1241.0,1241.0,1241.0,1489.2,89.4,1489.2,89.4,1489.2,89.4,Gradient Boosting
+2025,Cuajimalpa de Morelos,camiones_pasajeros,675.0,675.0,675.0,810.0,48.6,810.0,48.6,810.0,48.6,Gradient Boosting
+2025,Cuajimalpa de Morelos,motocicletas,15304.0,15304.0,15304.0,6121.6,61.2,6121.6,61.2,6121.6,61.2,Gradient Boosting
+2025,Cuauhtémoc,automoviles,497288.0,497288.0,497288.0,397830.4,7956.6,397830.4,7956.6,397830.4,7956.6,Gradient Boosting
+2025,Cuauhtémoc,camiones_carga,16233.0,16233.0,16233.0,19479.6,1168.8,19479.6,1168.8,19479.6,1168.8,Gradient Boosting
+2025,Cuauhtémoc,camiones_pasajeros,4538.0,4538.0,4538.0,5445.6,326.7,5445.6,326.7,5445.6,326.7,Gradient Boosting
+2025,Cuauhtémoc,motocicletas,67927.0,67927.0,67927.0,27170.8,271.7,27170.8,271.7,27170.8,271.7,Gradient Boosting
+2025,Gustavo A. Madero,automoviles,629314.0,629314.0,629314.0,503451.2,10069.0,503451.2,10069.0,503451.2,10069.0,Gradient Boosting
+2025,Gustavo A. Madero,camiones_carga,4988.0,4988.0,4988.0,5985.6,359.1,5985.6,359.1,5985.6,359.1,Gradient Boosting
+2025,Gustavo A. Madero,camiones_pasajeros,3941.0,3941.0,3941.0,4729.2,283.8,4729.2,283.8,4729.2,283.8,Gradient Boosting
+2025,Gustavo A. Madero,motocicletas,84295.0,84295.0,84295.0,33718.0,337.2,33718.0,337.2,33718.0,337.2,Gradient Boosting
+2025,Iztacalco,automoviles,249589.0,249589.0,249589.0,199671.2,3993.4,199671.2,3993.4,199671.2,3993.4,Gradient Boosting
+2025,Iztacalco,camiones_carga,3045.0,3045.0,3045.0,3654.0,219.2,3654.0,219.2,3654.0,219.2,Gradient Boosting
+2025,Iztacalco,camiones_pasajeros,1301.0,1301.0,1301.0,1561.2,93.7,1561.2,93.7,1561.2,93.7,Gradient Boosting
+2025,Iztacalco,motocicletas,33472.0,33472.0,33472.0,13388.8,133.9,13388.8,133.9,13388.8,133.9,Gradient Boosting
+2025,Iztapalapa,automoviles,749142.0,749142.0,749142.0,599313.6,11986.3,599313.6,11986.3,599313.6,11986.3,Gradient Boosting
+2025,Iztapalapa,camiones_carga,7644.0,7644.0,7644.0,9172.8,550.4,9172.8,550.4,9172.8,550.4,Gradient Boosting
+2025,Iztapalapa,camiones_pasajeros,5372.0,5372.0,5372.0,6446.4,386.8,6446.4,386.8,6446.4,386.8,Gradient Boosting
+2025,Iztapalapa,motocicletas,131700.0,131700.0,131700.0,52680.0,526.8,52680.0,526.8,52680.0,526.8,Gradient Boosting
+2025,La Magdalena Contreras,automoviles,124493.0,124493.0,124493.0,99594.4,1991.9,99594.4,1991.9,99594.4,1991.9,Gradient Boosting
+2025,La Magdalena Contreras,camiones_carga,450.0,450.0,450.0,540.0,32.4,540.0,32.4,540.0,32.4,Gradient Boosting
+2025,La Magdalena Contreras,camiones_pasajeros,459.0,459.0,459.0,550.8,33.0,550.8,33.0,550.8,33.0,Gradient Boosting
+2025,La Magdalena Contreras,motocicletas,20844.0,20844.0,20844.0,8337.6,83.4,8337.6,83.4,8337.6,83.4,Gradient Boosting
+2025,Miguel Hidalgo,automoviles,488049.0,488049.0,488049.0,390439.2,7808.8,390439.2,7808.8,390439.2,7808.8,Gradient Boosting
+2025,Miguel Hidalgo,camiones_carga,9855.0,9855.0,9855.0,11826.0,709.6,11826.0,709.6,11826.0,709.6,Gradient Boosting
+2025,Miguel Hidalgo,camiones_pasajeros,988.0,988.0,988.0,1185.6,71.1,1185.6,71.1,1185.6,71.1,Gradient Boosting
+2025,Miguel Hidalgo,motocicletas,41546.0,41546.0,41546.0,16618.4,166.2,16618.4,166.2,16618.4,166.2,Gradient Boosting
+2025,Milpa Alta,automoviles,49809.0,49809.0,49809.0,39847.2,796.9,39847.2,796.9,39847.2,796.9,Gradient Boosting
+2025,Milpa Alta,camiones_carga,291.0,291.0,291.0,349.2,21.0,349.2,21.0,349.2,21.0,Gradient Boosting
+2025,Milpa Alta,camiones_pasajeros,372.0,372.0,372.0,446.4,26.8,446.4,26.8,446.4,26.8,Gradient Boosting
+2025,Milpa Alta,motocicletas,10935.0,10935.0,10935.0,4374.0,43.7,4374.0,43.7,4374.0,43.7,Gradient Boosting
+2025,Tlalpan,automoviles,406761.0,406761.0,406761.0,325408.8,6508.2,325408.8,6508.2,325408.8,6508.2,Gradient Boosting
+2025,Tlalpan,camiones_carga,2562.0,2562.0,2562.0,3074.4,184.5,3074.4,184.5,3074.4,184.5,Gradient Boosting
+2025,Tlalpan,camiones_pasajeros,1953.0,1953.0,1953.0,2343.6,140.6,2343.6,140.6,2343.6,140.6,Gradient Boosting
+2025,Tlalpan,motocicletas,53406.0,53406.0,53406.0,21362.4,213.6,21362.4,213.6,21362.4,213.6,Gradient Boosting
+2025,Tláhuac,automoviles,130904.0,130904.0,130904.0,104723.2,2094.5,104723.2,2094.5,104723.2,2094.5,Gradient Boosting
+2025,Tláhuac,camiones_carga,742.0,742.0,742.0,890.4,53.4,890.4,53.4,890.4,53.4,Gradient Boosting
+2025,Tláhuac,camiones_pasajeros,1240.0,1240.0,1240.0,1488.0,89.3,1488.0,89.3,1488.0,89.3,Gradient Boosting
+2025,Tláhuac,motocicletas,37322.0,37322.0,37322.0,14928.8,149.3,14928.8,149.3,14928.8,149.3,Gradient Boosting
+2025,Venustiano Carranza,automoviles,280175.0,280175.0,280175.0,224140.0,4482.8,224140.0,4482.8,224140.0,4482.8,Gradient Boosting
+2025,Venustiano Carranza,camiones_carga,2397.0,2397.0,2397.0,2876.4,172.6,2876.4,172.6,2876.4,172.6,Gradient Boosting
+2025,Venustiano Carranza,camiones_pasajeros,1244.0,1244.0,1244.0,1492.8,89.6,1492.8,89.6,1492.8,89.6,Gradient Boosting
+2025,Venustiano Carranza,motocicletas,41120.0,41120.0,41120.0,16448.0,164.5,16448.0,164.5,16448.0,164.5,Gradient Boosting
+2025,Xochimilco,automoviles,181339.0,181339.0,181339.0,145071.2,2901.4,145071.2,2901.4,145071.2,2901.4,Gradient Boosting
+2025,Xochimilco,camiones_carga,2445.0,2445.0,2445.0,2934.0,176.0,2934.0,176.0,2934.0,176.0,Gradient Boosting
+2025,Xochimilco,camiones_pasajeros,1254.0,1254.0,1254.0,1504.8,90.3,1504.8,90.3,1504.8,90.3,Gradient Boosting
+2025,Xochimilco,motocicletas,50457.0,50457.0,50457.0,20182.8,201.8,20182.8,201.8,20182.8,201.8,Gradient Boosting
+2025,Álvaro Obregón,automoviles,431145.0,431145.0,431145.0,344916.0,6898.3,344916.0,6898.3,344916.0,6898.3,Gradient Boosting
+2025,Álvaro Obregón,camiones_carga,5012.0,5012.0,5012.0,6014.4,360.9,6014.4,360.9,6014.4,360.9,Gradient Boosting
+2025,Álvaro Obregón,camiones_pasajeros,2377.0,2377.0,2377.0,2852.4,171.1,2852.4,171.1,2852.4,171.1,Gradient Boosting
+2025,Álvaro Obregón,motocicletas,66342.0,66342.0,66342.0,26536.8,265.4,26536.8,265.4,26536.8,265.4,Gradient Boosting
+2026,Azcapotzalco,automoviles,302303.1,294814.9,309981.5,241842.5,4836.8,235851.9,4717.0,247985.2,4959.7,Gradient Boosting
+2026,Azcapotzalco,camiones_carga,4424.6,3808.7,5140.0,5309.5,318.6,4570.5,274.2,6168.0,370.1,Gradient Boosting
+2026,Azcapotzalco,camiones_pasajeros,1450.7,1369.9,1536.4,1740.9,104.5,1643.8,98.6,1843.6,110.6,Gradient Boosting
+2026,Azcapotzalco,motocicletas,40720.8,38278.5,43319.0,16288.3,162.9,15311.4,153.1,17327.6,173.3,Gradient Boosting
+2026,Benito Juárez,automoviles,506172.1,493633.9,519028.7,404937.7,8098.8,394907.1,7898.1,415223.0,8304.5,Gradient Boosting
+2026,Benito Juárez,camiones_carga,6480.5,5578.4,7528.3,7776.6,466.6,6694.1,401.6,9034.0,542.0,Gradient Boosting
+2026,Benito Juárez,camiones_pasajeros,775.4,732.2,821.2,930.5,55.8,878.7,52.7,985.4,59.1,Gradient Boosting
+2026,Benito Juárez,motocicletas,82436.9,77492.5,87696.7,32974.8,329.7,30997.0,310.0,35078.7,350.8,Gradient Boosting
+2026,Coyoacán,automoviles,497197.9,484882.1,509826.6,397758.3,7955.2,387905.6,7758.1,407861.3,8157.2,Gradient Boosting
+2026,Coyoacán,camiones_carga,3607.4,3105.3,4190.7,4328.8,259.7,3726.3,223.6,5028.8,301.7,Gradient Boosting
+2026,Coyoacán,camiones_pasajeros,1809.9,1709.0,1916.7,2171.8,130.3,2050.8,123.0,2300.0,138.0,Gradient Boosting
+2026,Coyoacán,motocicletas,61542.6,57851.4,65469.3,24617.0,246.2,23140.6,231.4,26187.7,261.9,Gradient Boosting
+2026,Cuajimalpa de Morelos,automoviles,151436.1,147684.9,155282.5,121148.9,2423.0,118147.9,2363.0,124226.0,2484.5,Gradient Boosting
+2026,Cuajimalpa de Morelos,camiones_carga,1254.9,1080.2,1457.8,1505.8,90.3,1296.2,77.8,1749.3,105.0,Gradient Boosting
+2026,Cuajimalpa de Morelos,camiones_pasajeros,665.2,628.1,704.5,798.3,47.9,753.8,45.2,845.4,50.7,Gradient Boosting
+2026,Cuajimalpa de Morelos,motocicletas,17355.3,16314.4,18462.7,6942.1,69.4,6525.8,65.3,7385.1,73.9,Gradient Boosting
+2026,Cuauhtémoc,automoviles,495997.5,483711.4,508595.7,396798.0,7936.0,386969.1,7739.4,406876.6,8137.5,Gradient Boosting
+2026,Cuauhtémoc,camiones_carga,16352.5,14076.4,18996.7,19623.0,1177.4,16891.7,1013.5,22796.0,1367.8,Gradient Boosting
+2026,Cuauhtémoc,camiones_pasajeros,4481.0,4231.3,4745.5,5377.2,322.6,5077.5,304.7,5694.6,341.7,Gradient Boosting
+2026,Cuauhtémoc,motocicletas,74300.9,69844.5,79041.6,29720.4,297.2,27937.8,279.4,31616.7,316.2,Gradient Boosting
+2026,Gustavo A. Madero,automoviles,626981.0,611450.3,642906.1,501584.8,10031.7,489160.2,9783.2,514324.9,10286.5,Gradient Boosting
+2026,Gustavo A. Madero,camiones_carga,4965.1,4274.0,5767.9,5958.1,357.5,5128.8,307.7,6921.5,415.3,Gradient Boosting
+2026,Gustavo A. Madero,camiones_pasajeros,3911.6,3693.6,4142.4,4693.9,281.6,4432.3,265.9,4970.9,298.3,Gradient Boosting
+2026,Gustavo A. Madero,motocicletas,94412.3,88749.7,100436.2,37764.9,377.6,35499.9,355.0,40174.5,401.7,Gradient Boosting
+2026,Iztacalco,automoviles,248663.7,242504.2,254979.7,198931.0,3978.6,194003.3,3880.1,203983.8,4079.7,Gradient Boosting
+2026,Iztacalco,camiones_carga,3062.1,2635.9,3557.3,3674.6,220.5,3163.1,189.8,4268.7,256.1,Gradient Boosting
+2026,Iztacalco,camiones_pasajeros,1288.3,1216.5,1364.4,1546.0,92.8,1459.8,87.6,1637.3,98.2,Gradient Boosting
+2026,Iztacalco,motocicletas,37897.8,35624.8,40315.9,15159.1,151.6,14249.9,142.5,16126.3,161.3,Gradient Boosting
+2026,Iztapalapa,automoviles,746364.7,727876.9,765322.2,597091.8,11941.8,582301.5,11646.0,612257.8,12245.2,Gradient Boosting
+2026,Iztapalapa,camiones_carga,7619.9,6559.3,8852.1,9143.9,548.6,7871.2,472.3,10622.5,637.3,Gradient Boosting
+2026,Iztapalapa,camiones_pasajeros,5327.2,5030.3,5641.6,6392.7,383.6,6036.4,362.2,6770.0,406.2,Gradient Boosting
+2026,Iztapalapa,motocicletas,148698.7,139780.2,158186.4,59479.5,594.8,55912.1,559.1,63274.5,632.7,Gradient Boosting
+2026,La Magdalena Contreras,automoviles,125076.3,121978.1,128253.2,100061.0,2001.2,97582.4,1951.6,102602.5,2052.1,Gradient Boosting
+2026,La Magdalena Contreras,camiones_carga,450.0,387.4,522.8,540.0,32.4,464.8,27.9,627.3,37.6,Gradient Boosting
+2026,La Magdalena Contreras,camiones_pasajeros,455.4,430.0,482.3,546.5,32.8,516.0,31.0,578.7,34.7,Gradient Boosting
+2026,La Magdalena Contreras,motocicletas,24011.8,22571.7,25543.9,9604.7,96.0,9028.7,90.3,10217.5,102.2,Gradient Boosting
+2026,Miguel Hidalgo,automoviles,486590.9,474537.8,498950.2,389272.7,7785.5,379630.2,7592.6,399160.2,7983.2,Gradient Boosting
+2026,Miguel Hidalgo,camiones_carga,9906.9,8527.9,11508.8,11888.3,713.3,10233.5,614.0,13810.6,828.6,Gradient Boosting
+2026,Miguel Hidalgo,camiones_pasajeros,972.8,918.6,1030.2,1167.3,70.0,1102.3,66.1,1236.2,74.2,Gradient Boosting
+2026,Miguel Hidalgo,motocicletas,45589.9,42855.6,48498.7,18236.0,182.4,17142.2,171.4,19399.5,194.0,Gradient Boosting
+2026,Milpa Alta,automoviles,49609.3,48380.4,50869.3,39687.4,793.7,38704.3,774.1,40695.5,813.9,Gradient Boosting
+2026,Milpa Alta,camiones_carga,296.3,255.1,344.3,355.6,21.3,306.1,18.4,413.1,24.8,Gradient Boosting
+2026,Milpa Alta,camiones_pasajeros,384.4,362.9,407.1,461.2,27.7,435.5,26.1,488.5,29.3,Gradient Boosting
+2026,Milpa Alta,motocicletas,12764.2,11998.6,13578.6,5105.7,51.1,4799.4,48.0,5431.4,54.3,Gradient Boosting
+2026,Tlalpan,automoviles,406089.6,396030.5,416404.1,324871.6,6497.4,316824.4,6336.5,333123.3,6662.5,Gradient Boosting
+2026,Tlalpan,camiones_carga,2557.4,2201.4,2970.9,3068.9,184.1,2641.7,158.5,3565.1,213.9,Gradient Boosting
+2026,Tlalpan,camiones_pasajeros,1927.1,1819.7,2040.9,2312.6,138.8,2183.7,131.0,2449.0,146.9,Gradient Boosting
+2026,Tlalpan,motocicletas,60884.4,57232.7,64769.1,24353.8,243.5,22893.1,228.9,25907.6,259.1,Gradient Boosting
+2026,Tláhuac,automoviles,130687.9,127450.7,134007.4,104550.3,2091.0,101960.6,2039.2,107205.9,2144.1,Gradient Boosting
+2026,Tláhuac,camiones_carga,748.4,644.2,869.4,898.0,53.9,773.0,46.4,1043.2,62.6,Gradient Boosting
+2026,Tláhuac,camiones_pasajeros,1230.0,1161.4,1302.5,1475.9,88.6,1393.7,83.6,1563.1,93.8,Gradient Boosting
+2026,Tláhuac,motocicletas,42548.2,39996.3,45262.9,17019.3,170.2,15998.5,160.0,18105.2,181.1,Gradient Boosting
+2026,Venustiano Carranza,automoviles,279136.3,272222.0,286226.3,223309.1,4466.2,217777.6,4355.6,228981.0,4579.6,Gradient Boosting
+2026,Venustiano Carranza,camiones_carga,2409.4,2074.1,2799.0,2891.3,173.5,2488.9,149.3,3358.8,201.5,Gradient Boosting
+2026,Venustiano Carranza,camiones_pasajeros,1238.4,1169.4,1311.5,1486.1,89.2,1403.2,84.2,1573.8,94.4,Gradient Boosting
+2026,Venustiano Carranza,motocicletas,45346.2,42626.5,48239.5,18138.5,181.4,17050.6,170.5,19295.8,193.0,Gradient Boosting
+2026,Xochimilco,automoviles,181359.7,176867.3,185966.1,145087.7,2901.8,141493.8,2829.9,148772.9,2975.5,Gradient Boosting
+2026,Xochimilco,camiones_carga,2436.1,2097.0,2830.0,2923.3,175.4,2516.4,151.0,3396.0,203.8,Gradient Boosting
+2026,Xochimilco,camiones_pasajeros,1265.4,1194.9,1340.1,1518.5,91.1,1433.9,86.0,1608.1,96.5,Gradient Boosting
+2026,Xochimilco,motocicletas,57746.7,54283.2,61431.2,23098.7,231.0,21713.3,217.1,24572.5,245.7,Gradient Boosting
+2026,Álvaro Obregón,automoviles,430696.3,420027.7,441635.9,344557.1,6891.1,336022.2,6720.4,353308.7,7066.2,Gradient Boosting
+2026,Álvaro Obregón,camiones_carga,5122.8,4409.8,5951.2,6147.4,368.8,5291.7,317.5,7141.4,428.5,Gradient Boosting
+2026,Álvaro Obregón,camiones_pasajeros,2342.0,2211.5,2480.3,2810.4,168.6,2653.8,159.2,2976.3,178.6,Gradient Boosting
+2026,Álvaro Obregón,motocicletas,74904.9,70412.3,79684.1,29962.0,299.6,28164.9,281.6,31873.6,318.7,Gradient Boosting
+2027,Azcapotzalco,automoviles,301366.4,290863.7,312248.4,241093.2,4821.9,232691.0,4653.8,249798.7,4996.0,Gradient Boosting
+2027,Azcapotzalco,camiones_carga,4400.7,3560.2,5439.8,5280.9,316.9,4272.2,256.3,6527.7,391.7,Gradient Boosting
+2027,Azcapotzalco,camiones_pasajeros,1465.1,1350.9,1588.8,1758.1,105.5,1621.1,97.3,1906.6,114.4,Gradient Boosting
+2027,Azcapotzalco,motocicletas,45963.3,42113.7,50164.9,18385.3,183.9,16845.5,168.5,20066.0,200.7,Gradient Boosting
+2027,Benito Juárez,automoviles,504603.7,487018.2,522824.3,403683.0,8073.7,389614.5,7792.3,418259.4,8365.2,Gradient Boosting
+2027,Benito Juárez,camiones_carga,6460.1,5226.2,7985.3,7752.1,465.1,6271.4,376.3,9582.4,574.9,Gradient Boosting
+2027,Benito Juárez,camiones_pasajeros,781.2,720.4,847.2,937.5,56.2,864.4,51.9,1016.7,61.0,Gradient Boosting
+2027,Benito Juárez,motocicletas,89656.2,82147.1,97851.8,35862.5,358.6,32858.8,328.6,39140.7,391.4,Gradient Boosting
+2027,Coyoacán,automoviles,495657.4,478383.6,513554.9,396525.9,7930.5,382706.9,7654.1,410843.9,8216.9,Gradient Boosting
+2027,Coyoacán,camiones_carga,3587.9,2902.6,4435.0,4305.5,258.3,3483.1,209.0,5322.0,319.3,Gradient Boosting
+2027,Coyoacán,camiones_pasajeros,1797.5,1657.4,1949.3,2156.9,129.4,1988.9,119.3,2339.2,140.3,Gradient Boosting
+2027,Coyoacán,motocicletas,67586.9,61926.1,73765.0,27034.7,270.3,24770.5,247.7,29506.0,295.1,Gradient Boosting
+2027,Cuajimalpa de Morelos,automoviles,150561.1,145314.0,155997.7,120448.9,2409.0,116251.2,2325.0,124798.1,2496.0,Gradient Boosting
+2027,Cuajimalpa de Morelos,camiones_carga,1246.9,1008.7,1541.3,1496.3,89.8,1210.5,72.6,1849.5,111.0,Gradient Boosting
+2027,Cuajimalpa de Morelos,camiones_pasajeros,663.3,611.7,719.4,796.0,47.8,734.0,44.0,863.2,51.8,Gradient Boosting
+2027,Cuajimalpa de Morelos,motocicletas,19699.5,18049.6,21500.3,7879.8,78.8,7219.8,72.2,8600.1,86.0,Gradient Boosting
+2027,Cuauhtémoc,automoviles,495012.7,477761.4,512887.0,396010.2,7920.2,382209.1,7644.2,410309.6,8206.2,Gradient Boosting
+2027,Cuauhtémoc,camiones_carga,16459.6,13315.7,20345.8,19751.5,1185.1,15978.9,958.7,24415.0,1464.9,Gradient Boosting
+2027,Cuauhtémoc,camiones_pasajeros,4456.8,4109.6,4833.3,5348.2,320.9,4931.6,295.9,5800.0,348.0,Gradient Boosting
+2027,Cuauhtémoc,motocicletas,81314.3,74503.9,88747.4,32525.7,325.3,29801.6,298.0,35498.9,355.0,Gradient Boosting
+2027,Gustavo A. Madero,automoviles,624656.6,602887.2,647212.1,499725.3,9994.5,482309.7,9646.2,517769.7,10355.4,Gradient Boosting
+2027,Gustavo A. Madero,camiones_carga,4938.3,3995.1,6104.3,5926.0,355.6,4794.1,287.6,7325.2,439.5,Gradient Boosting
+2027,Gustavo A. Madero,camiones_pasajeros,3942.0,3634.9,4275.0,4730.4,283.8,4361.9,261.7,5130.0,307.8,Gradient Boosting
+2027,Gustavo A. Madero,motocicletas,105287.9,96469.6,114912.4,42115.2,421.2,38587.8,385.9,45965.0,459.6,Gradient Boosting
+2027,Iztacalco,automoviles,247741.9,239108.0,256687.5,198193.5,3963.9,191286.4,3825.7,205350.0,4107.0,Gradient Boosting
+2027,Iztacalco,camiones_carga,3052.5,2469.4,3773.2,3663.0,219.8,2963.3,177.8,4527.8,271.7,Gradient Boosting
+2027,Iztacalco,camiones_pasajeros,1301.2,1199.9,1411.1,1561.5,93.7,1439.8,86.4,1693.4,101.6,Gradient Boosting
+2027,Iztacalco,motocicletas,42931.1,39335.4,46855.5,17172.4,171.7,15734.2,157.3,18742.2,187.4,Gradient Boosting
+2027,Iztapalapa,automoviles,743597.8,717683.2,770448.1,594878.2,11897.6,574146.6,11482.9,616358.5,12327.2,Gradient Boosting
+2027,Iztapalapa,camiones_carga,7580.3,6132.4,9370.1,9096.4,545.8,7358.9,441.5,11244.1,674.6,Gradient Boosting
+2027,Iztapalapa,camiones_pasajeros,5304.2,4891.0,5752.3,6365.1,381.9,5869.2,352.2,6902.8,414.2,Gradient Boosting
+2027,Iztapalapa,motocicletas,166546.0,152597.0,181770.1,66618.4,666.2,61038.8,610.4,72708.0,727.1,Gradient Boosting
+2027,La Magdalena Contreras,automoviles,125305.1,120938.2,129829.7,100244.1,2004.9,96750.5,1935.0,103863.7,2077.3,Gradient Boosting
+2027,La Magdalena Contreras,camiones_carga,447.9,362.3,553.6,537.4,32.2,434.8,26.1,664.3,39.9,Gradient Boosting
+2027,La Magdalena Contreras,camiones_pasajeros,453.6,418.3,491.9,544.3,32.7,501.9,30.1,590.3,35.4,Gradient Boosting
+2027,La Magdalena Contreras,motocicletas,27557.3,25249.3,30076.3,11022.9,110.2,10099.7,101.0,12030.5,120.3,Gradient Boosting
+2027,Miguel Hidalgo,automoviles,484137.8,467265.5,501619.4,387310.3,7746.2,373812.4,7476.2,401295.5,8025.9,Gradient Boosting
+2027,Miguel Hidalgo,camiones_carga,9941.2,8042.4,12288.4,11929.5,715.8,9650.9,579.1,14746.1,884.8,Gradient Boosting
+2027,Miguel Hidalgo,camiones_pasajeros,970.0,894.5,1052.0,1164.0,69.8,1073.4,64.4,1262.4,75.7,Gradient Boosting
+2027,Miguel Hidalgo,motocicletas,50252.3,46043.4,54845.9,20100.9,201.0,18417.4,184.2,21938.4,219.4,Gradient Boosting
+2027,Milpa Alta,automoviles,49410.3,47688.4,51194.5,39528.3,790.6,38150.7,763.0,40955.6,819.1,Gradient Boosting
+2027,Milpa Alta,camiones_carga,299.2,242.0,369.8,359.0,21.5,290.5,17.4,443.8,26.6,Gradient Boosting
+2027,Milpa Alta,camiones_pasajeros,386.5,356.4,419.1,463.8,27.8,427.7,25.7,503.0,30.2,Gradient Boosting
+2027,Milpa Alta,motocicletas,14704.0,13472.5,16048.1,5881.6,58.8,5389.0,53.9,6419.2,64.2,Gradient Boosting
+2027,Tlalpan,automoviles,404831.3,390722.8,419449.2,323865.1,6477.3,312578.3,6251.6,335559.4,6711.2,Gradient Boosting
+2027,Tlalpan,camiones_carga,2538.1,2053.3,3137.3,3045.7,182.7,2463.9,147.8,3764.8,225.9,Gradient Boosting
+2027,Tlalpan,camiones_pasajeros,1921.6,1771.9,2083.9,2305.9,138.4,2126.3,127.6,2500.7,150.0,Gradient Boosting
+2027,Tlalpan,motocicletas,69118.3,63329.4,75436.5,27647.3,276.5,25331.7,253.3,30174.6,301.7,Gradient Boosting
+2027,Tláhuac,automoviles,130283.0,125742.6,134987.3,104226.4,2084.5,100594.1,2011.9,107989.9,2159.8,Gradient Boosting
+2027,Tláhuac,camiones_carga,746.3,603.8,922.5,895.6,53.7,724.5,43.5,1107.0,66.4,Gradient Boosting
+2027,Tláhuac,camiones_pasajeros,1231.1,1135.2,1335.1,1477.3,88.6,1362.2,81.7,1602.1,96.1,Gradient Boosting
+2027,Tláhuac,motocicletas,48506.2,44443.6,52940.2,19402.5,194.0,17777.4,177.8,21176.1,211.8,Gradient Boosting
+2027,Venustiano Carranza,automoviles,278101.5,268409.6,288143.4,222481.2,4449.6,214727.7,4294.6,230514.7,4610.3,Gradient Boosting
+2027,Venustiano Carranza,camiones_carga,2415.7,1954.3,2986.0,2898.8,173.9,2345.1,140.7,3583.2,215.0,Gradient Boosting
+2027,Venustiano Carranza,camiones_pasajeros,1229.6,1133.8,1333.5,1475.6,88.5,1360.6,81.6,1600.2,96.0,Gradient Boosting
+2027,Venustiano Carranza,motocicletas,50170.8,45968.7,54756.9,20068.3,200.7,18387.5,183.9,21902.8,219.0,Gradient Boosting
+2027,Xochimilco,automoviles,181117.3,174805.3,187657.2,144893.8,2897.9,139844.2,2796.9,150125.8,3002.5,Gradient Boosting
+2027,Xochimilco,camiones_carga,2424.3,1961.3,2996.7,2909.2,174.6,2353.5,141.2,3596.1,215.8,Gradient Boosting
+2027,Xochimilco,camiones_pasajeros,1265.9,1167.3,1372.8,1519.1,91.1,1400.7,84.0,1647.4,98.8,Gradient Boosting
+2027,Xochimilco,motocicletas,65870.6,60353.6,71891.9,26348.2,263.5,24141.4,241.4,28756.7,287.6,Gradient Boosting
+2027,Álvaro Obregón,automoviles,429361.8,414398.5,444865.5,343489.5,6869.8,331518.8,6630.4,355892.4,7117.8,Gradient Boosting
+2027,Álvaro Obregón,camiones_carga,5125.0,4146.1,6335.0,6150.0,369.0,4975.3,298.5,7602.0,456.1,Gradient Boosting
+2027,Álvaro Obregón,camiones_pasajeros,2332.3,2150.6,2529.3,2798.8,167.9,2580.8,154.8,3035.2,182.1,Gradient Boosting
+2027,Álvaro Obregón,motocicletas,83895.2,76868.6,91564.1,33558.1,335.6,30747.4,307.5,36625.6,366.3,Gradient Boosting
+2028,Azcapotzalco,automoviles,300249.2,287484.4,313580.8,240199.4,4804.0,229987.5,4599.8,250864.6,5017.3,Gradient Boosting
+2028,Azcapotzalco,camiones_carga,4411.7,3403.0,5719.4,5294.1,317.6,4083.6,245.0,6863.3,411.8,Gradient Boosting
+2028,Azcapotzalco,camiones_pasajeros,1446.1,1309.4,1597.1,1735.3,104.1,1571.2,94.3,1916.5,115.0,Gradient Boosting
+2028,Azcapotzalco,motocicletas,52879.9,47507.8,58859.4,21151.9,211.5,19003.1,190.0,23543.8,235.4,Gradient Boosting
+2028,Benito Juárez,automoviles,502733.0,481359.9,525055.2,402186.4,8043.7,385087.9,7701.8,420044.2,8400.9,Gradient Boosting
+2028,Benito Juárez,camiones_carga,6426.5,4957.1,8331.4,7711.8,462.7,5948.5,356.9,9997.7,599.9,Gradient Boosting
+2028,Benito Juárez,camiones_pasajeros,782.3,708.3,863.9,938.7,56.3,850.0,51.0,1036.7,62.2,Gradient Boosting
+2028,Benito Juárez,motocicletas,98025.4,88066.9,109110.0,39210.2,392.1,35226.8,352.3,43644.0,436.4,Gradient Boosting
+2028,Coyoacán,automoviles,493819.9,472825.6,515746.3,395055.9,7901.1,378260.5,7565.2,412597.0,8251.9,Gradient Boosting
+2028,Coyoacán,camiones_carga,3596.9,2774.5,4663.0,4316.2,259.0,3329.4,199.8,5595.6,335.7,Gradient Boosting
+2028,Coyoacán,camiones_pasajeros,1788.0,1619.0,1974.8,2145.6,128.7,1942.8,116.6,2369.7,142.2,Gradient Boosting
+2028,Coyoacán,motocicletas,74058.9,66535.2,82433.4,29623.6,296.2,26614.1,266.1,32973.4,329.7,Gradient Boosting
+2028,Cuajimalpa de Morelos,automoviles,151017.5,144597.1,157722.9,120814.0,2416.3,115677.7,2313.6,126178.3,2523.6,Gradient Boosting
+2028,Cuajimalpa de Morelos,camiones_carga,1243.3,959.1,1611.9,1492.0,89.5,1150.9,69.1,1934.3,116.1,Gradient Boosting
+2028,Cuajimalpa de Morelos,camiones_pasajeros,659.9,597.5,728.8,791.9,47.5,717.0,43.0,874.6,52.5,Gradient Boosting
+2028,Cuajimalpa de Morelos,motocicletas,22842.3,20521.7,25425.3,9136.9,91.4,8208.7,82.1,10170.1,101.7,Gradient Boosting
+2028,Cuauhtémoc,automoviles,493728.1,472737.8,515650.5,394982.5,7899.7,378190.2,7563.8,412520.4,8250.4,Gradient Boosting
+2028,Cuauhtémoc,camiones_carga,16436.2,12678.2,21308.1,19723.4,1183.4,15213.8,912.8,25569.7,1534.2,Gradient Boosting
+2028,Cuauhtémoc,camiones_pasajeros,4453.0,4031.9,4918.0,5343.6,320.6,4838.3,290.3,5901.6,354.1,Gradient Boosting
+2028,Cuauhtémoc,motocicletas,89040.8,79995.0,99109.4,35616.3,356.2,31998.0,320.0,39643.8,396.4,Gradient Boosting
+2028,Gustavo A. Madero,automoviles,622340.9,595882.7,649973.8,497872.7,9957.5,476706.1,9534.1,519979.1,10399.6,Gradient Boosting
+2028,Gustavo A. Madero,camiones_carga,4950.6,3818.7,6418.1,5940.8,356.4,4582.5,274.9,7701.7,462.1,Gradient Boosting
+2028,Gustavo A. Madero,camiones_pasajeros,3908.9,3539.3,4317.1,4690.6,281.4,4247.1,254.8,5180.5,310.8,Gradient Boosting
+2028,Gustavo A. Madero,motocicletas,116483.0,104649.4,129654.8,46593.2,465.9,41859.8,418.6,51861.9,518.6,Gradient Boosting
+2028,Iztacalco,automoviles,246823.4,236330.0,257782.8,197458.7,3949.2,189064.0,3781.3,206226.2,4124.5,Gradient Boosting
+2028,Iztacalco,camiones_carga,3036.6,2342.3,3936.7,3643.9,218.6,2810.8,168.6,4724.1,283.4,Gradient Boosting
+2028,Iztacalco,camiones_pasajeros,1282.9,1161.6,1416.9,1539.5,92.4,1394.0,83.6,1700.3,102.0,Gradient Boosting
+2028,Iztacalco,motocicletas,49488.4,44460.8,55084.5,19795.4,198.0,17784.3,177.8,22033.8,220.3,Gradient Boosting
+2028,Iztapalapa,automoviles,740841.1,709345.0,773735.7,592672.9,11853.5,567476.0,11349.5,618988.6,12379.8,Gradient Boosting
+2028,Iztapalapa,camiones_carga,7599.2,5861.7,9851.7,9119.1,547.1,7034.1,422.0,11822.1,709.3,Gradient Boosting
+2028,Iztapalapa,camiones_pasajeros,5236.3,4741.2,5783.1,6283.5,377.0,5689.4,341.4,6939.7,416.4,Gradient Boosting
+2028,Iztapalapa,motocicletas,187571.6,168516.0,208781.9,75028.6,750.3,67406.4,674.1,83512.8,835.1,Gradient Boosting
+2028,La Magdalena Contreras,automoviles,125287.2,119960.7,130850.1,100229.7,2004.6,95968.6,1919.4,104680.1,2093.6,Gradient Boosting
+2028,La Magdalena Contreras,camiones_carga,445.6,343.8,577.7,534.8,32.1,412.5,24.8,693.3,41.6,Gradient Boosting
+2028,La Magdalena Contreras,camiones_pasajeros,447.1,404.8,493.8,536.6,32.2,485.8,29.1,592.6,35.6,Gradient Boosting
+2028,La Magdalena Contreras,motocicletas,31581.2,28372.8,35152.3,12632.5,126.3,11349.1,113.5,14060.9,140.6,Gradient Boosting
+2028,Miguel Hidalgo,automoviles,485478.8,464839.1,507034.9,388383.0,7767.7,371871.3,7437.4,405627.9,8112.6,Gradient Boosting
+2028,Miguel Hidalgo,camiones_carga,9876.3,7618.2,12803.8,11851.6,711.1,9141.8,548.5,15364.6,921.9,Gradient Boosting
+2028,Miguel Hidalgo,camiones_pasajeros,964.4,873.2,1065.1,1157.3,69.4,1047.9,62.9,1278.1,76.7,Gradient Boosting
+2028,Miguel Hidalgo,motocicletas,55365.5,49740.8,61626.1,22146.2,221.5,19896.3,199.0,24650.4,246.5,Gradient Boosting
+2028,Milpa Alta,automoviles,49212.2,47120.0,51397.3,39369.8,787.4,37696.0,753.9,41117.8,822.4,Gradient Boosting
+2028,Milpa Alta,camiones_carga,300.9,232.1,390.1,361.1,21.7,278.5,16.7,468.1,28.1,Gradient Boosting
+2028,Milpa Alta,camiones_pasajeros,387.0,350.4,427.4,464.4,27.9,420.4,25.2,512.8,30.8,Gradient Boosting
+2028,Milpa Alta,motocicletas,16875.2,15160.8,18783.4,6750.1,67.5,6064.3,60.6,7513.3,75.1,Gradient Boosting
+2028,Tlalpan,automoviles,403330.5,386183.3,421239.1,322664.4,6453.3,308946.6,6178.9,336991.3,6739.8,Gradient Boosting
+2028,Tlalpan,camiones_carga,2541.8,1960.7,3295.3,3050.2,183.0,2352.8,141.2,3954.3,237.3,Gradient Boosting
+2028,Tlalpan,camiones_pasajeros,1889.8,1711.1,2087.2,2267.8,136.1,2053.4,123.2,2504.6,150.3,Gradient Boosting
+2028,Tlalpan,motocicletas,77833.2,69926.1,86634.5,31133.3,311.3,27970.4,279.7,34653.8,346.5,Gradient Boosting
+2028,Tláhuac,automoviles,129800.0,124281.7,135563.3,103840.0,2076.8,99425.3,1988.5,108450.7,2169.0,Gradient Boosting
+2028,Tláhuac,camiones_carga,743.2,573.3,963.5,891.9,53.5,687.9,41.3,1156.2,69.4,Gradient Boosting
+2028,Tláhuac,camiones_pasajeros,1221.8,1106.3,1349.4,1466.2,88.0,1327.5,79.7,1619.3,97.2,Gradient Boosting
+2028,Tláhuac,motocicletas,55298.5,49680.7,61551.6,22119.4,221.2,19872.3,198.7,24620.6,246.2,Gradient Boosting
+2028,Venustiano Carranza,automoviles,277070.5,265291.1,289372.9,221656.4,4433.1,212232.9,4244.7,231498.3,4630.0,Gradient Boosting
+2028,Venustiano Carranza,camiones_carga,2404.6,1854.8,3117.3,2885.5,173.1,2225.7,133.5,3740.8,224.4,Gradient Boosting
+2028,Venustiano Carranza,camiones_pasajeros,1233.1,1116.5,1361.9,1479.7,88.8,1339.8,80.4,1634.2,98.1,Gradient Boosting
+2028,Venustiano Carranza,motocicletas,55508.6,49869.5,61785.5,22203.5,222.0,19947.8,199.5,24714.2,247.1,Gradient Boosting
+2028,Xochimilco,automoviles,180875.2,173185.5,188906.4,144700.2,2894.0,138548.4,2771.0,151125.1,3022.5,Gradient Boosting
+2028,Xochimilco,camiones_carga,2415.5,1863.2,3131.5,2898.6,173.9,2235.9,134.2,3757.8,225.5,Gradient Boosting
+2028,Xochimilco,camiones_pasajeros,1249.9,1131.7,1380.4,1499.9,90.0,1358.1,81.5,1656.5,99.4,Gradient Boosting
+2028,Xochimilco,motocicletas,74372.6,66817.0,82782.6,29749.0,297.5,26726.8,267.3,33113.0,331.1,Gradient Boosting
+2028,Álvaro Obregón,automoviles,427770.1,409583.9,446763.8,342216.1,6844.3,327667.1,6553.3,357411.0,7148.2,Gradient Boosting
+2028,Álvaro Obregón,camiones_carga,5098.3,3932.6,6609.5,6118.0,367.1,4719.2,283.1,7931.4,475.9,Gradient Boosting
+2028,Álvaro Obregón,camiones_pasajeros,2300.6,2083.1,2540.9,2760.8,165.6,2499.7,150.0,3049.1,182.9,Gradient Boosting
+2028,Álvaro Obregón,motocicletas,94486.5,84887.5,105170.9,37794.6,377.9,33955.0,339.6,42068.4,420.7,Gradient Boosting
+2029,Azcapotzalco,automoviles,299136.1,284500.1,314525.0,239308.9,4786.2,227600.1,4552.0,251620.0,5032.4,Gradient Boosting
+2029,Azcapotzalco,camiones_carga,4388.8,3252.1,5922.8,5266.5,316.0,3902.5,234.1,7107.4,426.4,Gradient Boosting
+2029,Azcapotzalco,camiones_pasajeros,1436.0,1280.4,1610.5,1723.2,103.4,1536.5,92.2,1932.6,116.0,Gradient Boosting
+2029,Azcapotzalco,motocicletas,60571.3,53523.4,68547.3,24228.5,242.3,21409.3,214.1,27418.9,274.2,Gradient Boosting
+2029,Benito Juárez,automoviles,500869.3,476363.0,526636.3,400695.4,8013.9,381090.4,7621.8,421309.0,8426.2,Gradient Boosting
+2029,Benito Juárez,camiones_carga,6442.5,4773.9,8694.4,7731.0,463.9,5728.6,343.7,10433.3,626.0,Gradient Boosting
+2029,Benito Juárez,camiones_pasajeros,773.1,689.3,867.0,927.7,55.7,827.2,49.6,1040.4,62.4,Gradient Boosting
+2029,Benito Juárez,motocicletas,107339.7,94849.9,121474.2,42935.9,429.4,37940.0,379.4,48589.7,485.9,Gradient Boosting
+2029,Coyoacán,automoviles,491989.1,467917.3,517299.3,393591.3,7871.8,374333.9,7486.7,413839.5,8276.8,Gradient Boosting
+2029,Coyoacán,camiones_carga,3578.2,2651.4,4828.9,4293.8,257.6,3181.7,190.9,5794.6,347.7,Gradient Boosting
+2029,Coyoacán,camiones_pasajeros,1772.8,1580.7,1988.3,2127.4,127.6,1896.9,113.8,2385.9,143.2,Gradient Boosting
+2029,Coyoacán,motocicletas,81049.5,71618.8,91722.0,32419.8,324.2,28647.5,286.5,36688.8,366.9,Gradient Boosting
+2029,Cuajimalpa de Morelos,automoviles,150457.6,143096.1,158197.9,120366.1,2407.3,114476.9,2289.5,126558.3,2531.2,Gradient Boosting
+2029,Cuajimalpa de Morelos,camiones_carga,1243.5,921.4,1678.2,1492.2,89.5,1105.7,66.3,2013.8,120.8,Gradient Boosting
+2029,Cuajimalpa de Morelos,camiones_pasajeros,655.3,584.3,735.0,786.4,47.2,701.2,42.1,882.0,52.9,Gradient Boosting
+2029,Cuajimalpa de Morelos,motocicletas,26228.7,23176.8,29682.5,10491.5,104.9,9270.7,92.7,11873.0,118.7,Gradient Boosting
+2029,Cuauhtémoc,automoviles,492446.9,468352.7,517780.6,393957.5,7879.2,374682.2,7493.6,414224.5,8284.5,Gradient Boosting
+2029,Cuauhtémoc,camiones_carga,16379.0,12136.7,22104.1,19654.8,1179.3,14564.1,873.8,26524.9,1591.5,Gradient Boosting
+2029,Cuauhtémoc,camiones_pasajeros,4403.7,3926.5,4938.8,5284.4,317.1,4711.8,282.7,5926.6,355.6,Gradient Boosting
+2029,Cuauhtémoc,motocicletas,97445.5,86107.0,110277.1,38978.2,389.8,34442.8,344.4,44110.8,441.1,Gradient Boosting
+2029,Gustavo A. Madero,automoviles,620033.7,589697.0,651931.1,496026.9,9920.5,471757.6,9435.2,521544.9,10430.9,Gradient Boosting
+2029,Gustavo A. Madero,camiones_carga,4924.9,3649.3,6646.3,5909.9,354.6,4379.2,262.8,7975.6,478.5,Gradient Boosting
+2029,Gustavo A. Madero,camiones_pasajeros,3892.0,3470.3,4365.0,4670.4,280.2,4164.3,249.9,5238.0,314.3,Gradient Boosting
+2029,Gustavo A. Madero,motocicletas,127637.3,112785.8,144444.5,51054.9,510.5,45114.3,451.1,57777.8,577.8,Gradient Boosting
+2029,Iztacalco,automoviles,245908.4,233876.7,258559.0,196726.7,3934.5,187101.4,3742.0,206847.2,4136.9,Gradient Boosting
+2029,Iztacalco,camiones_carga,3044.2,2255.7,4108.2,3653.0,219.2,2706.9,162.4,4929.9,295.8,Gradient Boosting
+2029,Iztacalco,camiones_pasajeros,1274.0,1135.9,1428.8,1528.8,91.7,1363.1,81.8,1714.6,102.9,Gradient Boosting
+2029,Iztacalco,motocicletas,56731.1,50130.0,64201.4,22692.4,226.9,20052.0,200.5,25680.6,256.8,Gradient Boosting
+2029,Iztapalapa,automoviles,738094.6,701981.5,776065.6,590475.7,11809.5,561585.2,11231.7,620852.5,12417.0,Gradient Boosting
+2029,Iztapalapa,camiones_carga,7559.7,5601.7,10202.1,9071.6,544.3,6722.0,403.3,12242.5,734.6,Gradient Boosting
+2029,Iztapalapa,camiones_pasajeros,5231.9,4665.0,5867.7,6278.3,376.7,5597.9,335.9,7041.3,422.5,Gradient Boosting
+2029,Iztapalapa,motocicletas,212393.4,187679.9,240361.3,84957.4,849.6,75071.9,750.7,96144.5,961.4,Gradient Boosting
+2029,La Magdalena Contreras,automoviles,124899.0,118788.0,131324.4,99919.2,1998.4,95030.4,1900.6,105059.5,2101.2,Gradient Boosting
+2029,La Magdalena Contreras,camiones_carga,443.4,328.6,598.4,532.1,31.9,394.3,23.7,718.1,43.1,Gradient Boosting
+2029,La Magdalena Contreras,camiones_pasajeros,446.9,398.5,501.3,536.3,32.2,478.2,28.7,601.5,36.1,Gradient Boosting
+2029,La Magdalena Contreras,motocicletas,36065.4,31868.9,40814.5,14426.2,144.3,12747.6,127.5,16325.8,163.3,Gradient Boosting
+2029,Miguel Hidalgo,automoviles,482736.3,459117.2,507570.5,386189.1,7723.8,367293.8,7345.9,406056.4,8121.1,Gradient Boosting
+2029,Miguel Hidalgo,camiones_carga,9866.1,7310.7,13314.7,11839.3,710.4,8772.9,526.4,15977.6,958.7,Gradient Boosting
+2029,Miguel Hidalgo,camiones_pasajeros,960.1,856.1,1076.8,1152.2,69.1,1027.3,61.6,1292.2,77.5,Gradient Boosting
+2029,Miguel Hidalgo,motocicletas,60964.0,53870.4,68991.7,24385.6,243.9,21548.1,215.5,27596.7,276.0,Gradient Boosting
+2029,Milpa Alta,automoviles,49014.9,46616.7,51536.4,39211.9,784.2,37293.3,745.9,41229.1,824.6,Gradient Boosting
+2029,Milpa Alta,camiones_carga,302.6,224.2,408.4,363.1,21.8,269.1,16.1,490.0,29.4,Gradient Boosting
+2029,Milpa Alta,camiones_pasajeros,385.0,343.3,431.8,462.0,27.7,411.9,24.7,518.1,31.1,Gradient Boosting
+2029,Milpa Alta,motocicletas,19339.2,17089.0,21885.8,7735.7,77.4,6835.6,68.4,8754.3,87.5,Gradient Boosting
+2029,Tlalpan,automoviles,401835.3,382174.5,422507.5,321468.2,6429.4,305739.6,6114.8,338006.0,6760.1,Gradient Boosting
+2029,Tlalpan,camiones_carga,2528.6,1873.7,3412.5,3034.3,182.1,2248.4,134.9,4095.0,245.7,Gradient Boosting
+2029,Tlalpan,camiones_pasajeros,1906.0,1699.4,2137.6,2287.1,137.2,2039.3,122.4,2565.1,153.9,Gradient Boosting
+2029,Tlalpan,motocicletas,87077.7,76945.5,98544.0,34831.1,348.3,30778.2,307.8,39417.6,394.2,Gradient Boosting
+2029,Tláhuac,automoviles,129318.8,122991.5,135971.5,103455.0,2069.1,98393.2,1967.9,108777.2,2175.5,Gradient Boosting
+2029,Tláhuac,camiones_carga,739.7,548.1,998.2,887.6,53.3,657.7,39.5,1197.9,71.9,Gradient Boosting
+2029,Tláhuac,camiones_pasajeros,1222.9,1090.4,1371.5,1467.5,88.0,1308.5,78.5,1645.8,98.7,Gradient Boosting
+2029,Tláhuac,motocicletas,63112.6,55768.9,71423.2,25245.0,252.5,22307.6,223.1,28569.3,285.7,Gradient Boosting
+2029,Venustiano Carranza,automoviles,276043.3,262537.2,290244.3,220834.7,4416.7,210029.8,4200.6,232195.4,4643.9,Gradient Boosting
+2029,Venustiano Carranza,camiones_carga,2391.6,1772.2,3227.6,2869.9,172.2,2126.6,127.6,3873.1,232.4,Gradient Boosting
+2029,Venustiano Carranza,camiones_pasajeros,1222.8,1090.3,1371.4,1467.4,88.0,1308.4,78.5,1645.7,98.7,Gradient Boosting
+2029,Venustiano Carranza,motocicletas,61414.4,54268.4,69501.4,24565.8,245.7,21707.3,217.1,27800.6,278.0,Gradient Boosting
+2029,Xochimilco,automoviles,180523.2,171690.7,189810.1,144418.6,2888.4,137352.5,2747.1,151848.1,3037.0,Gradient Boosting
+2029,Xochimilco,camiones_carga,2407.2,1783.7,3248.6,2888.6,173.3,2140.5,128.4,3898.3,233.9,Gradient Boosting
+2029,Xochimilco,camiones_pasajeros,1242.2,1107.6,1393.2,1490.7,89.4,1329.2,79.7,1671.9,100.3,Gradient Boosting
+2029,Xochimilco,motocicletas,83392.4,73689.0,94373.4,33357.0,333.6,29475.6,294.8,37749.4,377.5,Gradient Boosting
+2029,Álvaro Obregón,automoviles,426184.2,405332.1,448109.1,340947.4,6818.9,324265.7,6485.3,358487.3,7169.7,Gradient Boosting
+2029,Álvaro Obregón,camiones_carga,5102.4,3780.8,6885.9,6122.9,367.4,4537.0,272.2,8263.1,495.8,Gradient Boosting
+2029,Álvaro Obregón,camiones_pasajeros,2329.9,2077.5,2613.1,2795.9,167.8,2492.9,149.6,3135.7,188.1,Gradient Boosting
+2029,Álvaro Obregón,motocicletas,106990.2,94541.1,121078.6,42796.1,428.0,37816.4,378.2,48431.4,484.3,Gradient Boosting
+2030,Azcapotzalco,automoviles,298027.1,281772.0,315220.0,238421.7,4768.4,225417.6,4508.4,252176.0,5043.5,Gradient Boosting
+2030,Azcapotzalco,camiones_carga,4389.6,3139.6,6137.3,5267.5,316.1,3767.5,226.1,7364.7,441.9,Gradient Boosting
+2030,Azcapotzalco,camiones_pasajeros,1429.1,1257.1,1624.6,1714.9,102.9,1508.5,90.5,1949.5,117.0,Gradient Boosting
+2030,Azcapotzalco,motocicletas,68802.2,59915.3,79007.2,27520.9,275.2,23966.1,239.7,31602.9,316.0,Gradient Boosting
+2030,Benito Juárez,automoviles,499012.4,471795.1,527799.9,399210.0,7984.2,377436.1,7548.7,422239.9,8444.8,Gradient Boosting
+2030,Benito Juárez,camiones_carga,6409.0,4583.9,8960.7,7690.8,461.4,5500.7,330.0,10752.8,645.2,Gradient Boosting
+2030,Benito Juárez,camiones_pasajeros,771.6,678.7,877.2,925.9,55.6,814.5,48.9,1052.6,63.2,Gradient Boosting
+2030,Benito Juárez,motocicletas,117539.1,102357.0,134973.0,47015.6,470.2,40942.8,409.4,53989.2,539.9,Gradient Boosting
+2030,Coyoacán,automoviles,490165.2,463430.5,518442.3,392132.2,7842.6,370744.4,7414.9,414753.8,8295.1,Gradient Boosting
+2030,Coyoacán,camiones_carga,3578.8,2559.7,5003.7,4294.6,257.7,3071.6,184.3,6004.5,360.3,Gradient Boosting
+2030,Coyoacán,camiones_pasajeros,1766.3,1553.7,2007.9,2119.5,127.2,1864.5,111.9,2409.5,144.6,Gradient Boosting
+2030,Coyoacán,motocicletas,88699.9,77242.9,101856.3,35480.0,354.8,30897.2,309.0,40742.5,407.4,Gradient Boosting
+2030,Cuajimalpa de Morelos,automoviles,149899.9,141724.0,158547.4,119919.9,2398.4,113379.2,2267.6,126837.9,2536.8,Gradient Boosting
+2030,Cuajimalpa de Morelos,camiones_carga,1243.7,889.5,1738.8,1492.4,89.5,1067.4,64.0,2086.6,125.2,Gradient Boosting
+2030,Cuajimalpa de Morelos,camiones_pasajeros,653.6,574.9,743.0,784.3,47.1,689.9,41.4,891.6,53.5,Gradient Boosting
+2030,Cuajimalpa de Morelos,motocicletas,30074.7,26190.0,34535.5,12029.9,120.3,10476.0,104.8,13814.2,138.1,Gradient Boosting
+2030,Cuauhtémoc,automoviles,491169.0,464379.5,519504.0,392935.2,7858.7,371503.6,7430.1,415603.2,8312.1,Gradient Boosting
+2030,Cuauhtémoc,camiones_carga,16312.0,11666.9,22806.5,19574.4,1174.5,14000.3,840.0,27367.8,1642.1,Gradient Boosting
+2030,Cuauhtémoc,camiones_pasajeros,4398.2,3868.9,5000.0,5277.9,316.7,4642.7,278.6,6000.0,360.0,Gradient Boosting
+2030,Cuauhtémoc,motocicletas,106643.6,92868.9,122461.5,42657.4,426.6,37147.6,371.5,48984.6,489.8,Gradient Boosting
+2030,Gustavo A. Madero,automoviles,617735.1,584042.3,653371.5,494188.1,9883.8,467233.9,9344.7,522697.2,10453.9,Gradient Boosting
+2030,Gustavo A. Madero,camiones_carga,4925.8,3523.1,6887.0,5911.0,354.7,4227.7,253.7,8264.4,495.9,Gradient Boosting
+2030,Gustavo A. Madero,camiones_pasajeros,3834.9,3373.3,4359.5,4601.8,276.1,4048.0,242.9,5231.4,313.9,Gradient Boosting
+2030,Gustavo A. Madero,motocicletas,139685.3,121642.7,160404.0,55874.1,558.7,48657.1,486.6,64161.6,641.6,Gradient Boosting
+2030,Iztacalco,automoviles,244996.7,231634.0,259130.3,195997.4,3919.9,185307.2,3706.1,207304.3,4146.1,Gradient Boosting
+2030,Iztacalco,camiones_carga,3028.4,2166.0,4234.1,3634.0,218.0,2599.2,156.0,5080.9,304.9,Gradient Boosting
+2030,Iztacalco,camiones_pasajeros,1267.9,1115.3,1441.3,1521.4,91.3,1338.3,80.3,1729.6,103.8,Gradient Boosting
+2030,Iztacalco,motocicletas,64786.4,56418.2,74395.8,25914.6,259.1,22567.3,225.7,29758.3,297.6,Gradient Boosting
+2030,Iztapalapa,automoviles,735358.3,695250.1,777780.3,588286.7,11765.7,556200.1,11124.0,622224.2,12444.5,Gradient Boosting
+2030,Iztapalapa,camiones_carga,7561.1,5408.0,10571.5,9073.4,544.4,6489.6,389.4,12685.9,761.2,Gradient Boosting
+2030,Iztapalapa,camiones_pasajeros,5160.8,4539.7,5866.9,6193.0,371.6,5447.7,326.9,7040.3,422.4,Gradient Boosting
+2030,Iztapalapa,motocicletas,242290.3,210994.7,278227.9,96916.1,969.2,84397.9,844.0,111291.2,1112.9,Gradient Boosting
+2030,La Magdalena Contreras,automoviles,124436.0,117648.9,131614.5,99548.8,1991.0,94119.1,1882.4,105291.6,2105.8,Gradient Boosting
+2030,La Magdalena Contreras,camiones_carga,441.2,315.6,616.9,529.5,31.8,378.7,22.7,740.3,44.4,Gradient Boosting
+2030,La Magdalena Contreras,camiones_pasajeros,444.0,390.5,504.7,532.8,32.0,468.6,28.1,605.6,36.3,Gradient Boosting
+2030,La Magdalena Contreras,motocicletas,41115.6,35804.9,47214.1,16446.3,164.5,14322.0,143.2,18885.6,188.9,Gradient Boosting
+2030,Miguel Hidalgo,automoviles,482960.9,456619.1,510822.3,386368.7,7727.4,365295.2,7305.9,408657.9,8173.2,Gradient Boosting
+2030,Miguel Hidalgo,camiones_carga,9795.7,7006.2,13695.8,11754.8,705.3,8407.4,504.4,16434.9,986.1,Gradient Boosting
+2030,Miguel Hidalgo,camiones_pasajeros,948.5,834.4,1078.3,1138.2,68.3,1001.2,60.1,1293.9,77.6,Gradient Boosting
+2030,Miguel Hidalgo,motocicletas,66846.5,58212.2,76761.4,26738.6,267.4,23284.9,232.8,30704.6,307.0,Gradient Boosting
+2030,Milpa Alta,automoviles,48818.3,46155.6,51634.6,39054.6,781.1,36924.5,738.5,41307.7,826.2,Gradient Boosting
+2030,Milpa Alta,camiones_carga,304.3,217.7,425.5,365.2,21.9,261.2,15.7,510.6,30.6,Gradient Boosting
+2030,Milpa Alta,camiones_pasajeros,385.4,339.0,438.1,462.5,27.7,406.8,24.4,525.8,31.5,Gradient Boosting
+2030,Milpa Alta,motocicletas,22146.6,19286.0,25431.5,8858.7,88.6,7714.4,77.1,10172.6,101.7,Gradient Boosting
+2030,Tlalpan,automoviles,400345.6,378509.8,423441.0,320276.4,6405.5,302807.8,6056.2,338752.8,6775.1,Gradient Boosting
+2030,Tlalpan,camiones_carga,2529.1,1808.9,3536.0,3034.9,182.1,2170.7,130.2,4243.2,254.6,Gradient Boosting
+2030,Tlalpan,camiones_pasajeros,1882.8,1656.2,2140.4,2259.4,135.6,1987.5,119.2,2568.5,154.1,Gradient Boosting
+2030,Tlalpan,motocicletas,96838.7,84330.4,111202.2,38735.5,387.4,33732.2,337.3,44480.9,444.8,Gradient Boosting
+2030,Tláhuac,automoviles,128839.4,121812.2,136272.0,103071.5,2061.4,97449.7,1949.0,109017.6,2180.4,Gradient Boosting
+2030,Tláhuac,camiones_carga,736.0,526.4,1029.1,883.2,53.0,631.7,37.9,1234.9,74.1,Gradient Boosting
+2030,Tláhuac,camiones_pasajeros,1211.4,1065.6,1377.2,1453.7,87.2,1278.7,76.7,1652.6,99.2,Gradient Boosting
+2030,Tláhuac,motocicletas,71352.2,62135.9,81935.5,28540.9,285.4,24854.4,248.5,32774.2,327.7,Gradient Boosting
+2030,Venustiano Carranza,automoviles,275020.0,260019.7,290885.6,220016.0,4400.3,208015.8,4160.3,232708.5,4654.2,Gradient Boosting
+2030,Venustiano Carranza,camiones_carga,2397.6,1714.8,3352.2,2877.1,172.6,2057.8,123.5,4022.6,241.4,Gradient Boosting
+2030,Venustiano Carranza,camiones_pasajeros,1224.4,1077.1,1392.0,1469.3,88.2,1292.5,77.5,1670.4,100.2,Gradient Boosting
+2030,Venustiano Carranza,motocicletas,67383.8,58680.1,77378.4,26953.5,269.5,23472.0,234.7,30951.4,309.5,Gradient Boosting
+2030,Xochimilco,automoviles,180171.9,170344.9,190565.8,144137.5,2882.7,136275.9,2725.5,152452.6,3049.1,Gradient Boosting
+2030,Xochimilco,camiones_carga,2398.9,1715.8,3354.0,2878.7,172.7,2058.9,123.5,4024.8,241.5,Gradient Boosting
+2030,Xochimilco,camiones_pasajeros,1250.4,1099.9,1421.5,1500.5,90.0,1319.9,79.2,1705.8,102.3,Gradient Boosting
+2030,Xochimilco,motocicletas,93920.2,81788.9,107850.9,37568.1,375.7,32715.6,327.2,43140.4,431.4,Gradient Boosting
+2030,Álvaro Obregón,automoviles,424604.3,401445.4,449099.2,339683.4,6793.7,321156.3,6423.1,359279.4,7185.6,Gradient Boosting
+2030,Álvaro Obregón,camiones_carga,5075.9,3630.4,7096.8,6091.0,365.5,4356.5,261.4,8516.2,511.0,Gradient Boosting
+2030,Álvaro Obregón,camiones_pasajeros,2308.6,2030.7,2624.4,2770.3,166.2,2436.9,146.2,3149.3,189.0,Gradient Boosting
+2030,Álvaro Obregón,motocicletas,122050.3,106285.6,140153.4,48820.1,488.2,42514.2,425.1,56061.3,560.6,Gradient Boosting

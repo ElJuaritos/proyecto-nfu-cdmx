@@ -1,0 +1,13 @@
+clase,escenario,llantas_por_vehiculo,peso_llanta_usada_kg,anios_entre_cambios,fuente
+automoviles,conservador,4,8.5,4.0,"Peso de llanta ligera usada 8.5 kg y reposición de 1.1 llantas/año por cada 4 (~3.6 años): MMA Chile / Amphos21 (2017)"
+automoviles,central,4,9.5,3.5,"Mezcla sedán 8.5 kg (MMA Chile 2017) y SUV/minivan ~12 kg (Tire Stewardship Manitoba 2022, 11.8 kg promedio pesado); ~22-35% SUV en el parque (SEDEMA, Inventario de emisiones ZMVM 2018; AMDA 2025)"
+automoviles,alto,4,12.0,3.0,"Cota superior: todo el parque con peso de llanta norteamericana de auto+SUV (Manitoba 2022) y cambio más frecuente por taxis"
+camiones_pasajeros,conservador,6,30,2.0,"Mezcla microbús/autobús; reposición de llanta pesada cada ~2 años (MMA Chile 2017)"
+camiones_pasajeros,central,6,40,1.5,"Microbús ~28 kg y autobús ~50 kg por llanta (Chile 2017: 44.5 kg promedio pesada); uso urbano intensivo"
+camiones_pasajeros,alto,6,50,1.0,"Todo como autobús (52.5 kg llanta pesada convencional, MMA Chile 2017) con cambio anual"
+camiones_carga,conservador,5,25,3.0,"Mezcla SEDEMA 2018: 66% hasta 3.8 t (4 llantas ~14 kg), 31% más de 3.8 t (6 llantas ~50 kg), 3% tractocamiones (18 llantas)"
+camiones_carga,central,5,31,2.5,"Promedio ponderado de la mezcla SEDEMA 2018 (5.05 llantas, 31.3 kg); reposición pesada cada ~2 años y ligera cada ~3.5 (MMA Chile 2017)"
+camiones_carga,alto,5,40,2.0,"Mayor proporción de pesados; reposición cada 2 años (MMA Chile 2017)"
+motocicletas,conservador,2,3.5,3.0,"Peso de catálogo de llantas de moto urbana (2.5-5 kg); dato más débil, aporta ~4% del tonelaje"
+motocicletas,central,2,4.0,2.0,"Peso de catálogo; vida de 15-25 mil km y uso intensivo de reparto"
+motocicletas,alto,2,5.0,1.5,"Peso de catálogo; reparto con alto kilometraje"

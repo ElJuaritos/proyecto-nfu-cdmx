@@ -4,7 +4,7 @@ Proyecto final de Minería de Datos (CRISP-DM). Pronostica el parque vehicular d
 
 ## Estructura
 ```
-data/raw/          Excel del OLAP de INEGI (2021-2025), documento NFU (PDF) y supuestos de trituradora y costos (CSV)
+data/raw/          Excel del OLAP de INEGI (2021-2025), documento NFU (PDF, solo referencia; no se usa en los cálculos), supuestos de conversión a NFU con fuentes, trituradora y costos (CSV)
 data/processed/    vmrc_cdmx_alcaldias_1980_2025.csv  (generado por src/descargar_vmrc.py)
                    pronostico_2026_2030.csv           (generado por el notebook 02)
 src/               descargar_vmrc.py: descarga los datos abiertos de INEGI y filtra la CDMX
@@ -14,9 +14,10 @@ figuras/           gráficas exportadas por los notebooks
 ```
 
 ## Resultados principales
-- **Demanda:** la CDMX genera ~101 mil t de NFU en 2025 (4.99 M de llantas) y ~102.4 mil t en 2030 (banda ~80%: 95-111 mil t). Las llantas crecen 3.5% a 2030, las toneladas solo 1%: los autos (90% del tonelaje) ya no crecen y las motos (+12% anual) usan llantas ligeras.
-- **Modelo:** Gradient Boosting sobre el crecimiento anual (Δlog) por alcaldía y clase, con validación de origen móvil. En la prueba 2023-2025: WAPE ponderado por llantas 1.57%, error del total de NFU 0.87%, MAPE promedio por serie 3.18% (mejor referencia, deriva de 3 años: 1.73%, 0.91% y 5.32%).
-- **Decisión:** 2, 4 o 6 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030.
+- **Demanda:** la CDMX genera ~74 mil t de NFU en 2025 (7.6 M de llantas) y ~75.5 mil t en 2030 (banda ~80% del pronóstico: 70-82 mil t). Las llantas crecen 6.8% a 2030, las toneladas solo 1.9%: los autos (83% del tonelaje) ya no crecen y las motos (+12% anual) usan llantas ligeras.
+- **Supuestos de conversión** (`data/raw/supuestos_conversion_nfu.csv`): llantas por vehículo, peso de la llanta usada y años entre cambios por clase, con fuente (MMA Chile/Amphos21 2017, SEDEMA 2018, Manitoba 2022). Sensibilidad 2030: 56 mil t (conservador) a 115 mil t (alto).
+- **Modelo:** Gradient Boosting sobre el crecimiento anual (Δlog) por alcaldía y clase, con validación de origen móvil. En la prueba 2023-2025: WAPE ponderado por NFU 1.69%, error del total de NFU 0.75%, MAPE promedio por serie 3.18% (mejor referencia, deriva de 3 años: 1.97%, 0.78% y 5.32%).
+- **Decisión:** 2, 3 o 4 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030 (con chip fino la utilización pasa de 90%).
 
 ## Mapa de CRISP-DM
 | Fase | Dónde |

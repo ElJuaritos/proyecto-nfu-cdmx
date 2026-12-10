@@ -17,7 +17,7 @@ figuras/           gráficas exportadas por los notebooks
 - **Demanda:** la CDMX genera ~74 mil t de NFU en 2025 (7.6 M de llantas) y ~75.5 mil t en 2030 (banda ~80% del pronóstico: 70-82 mil t). Las llantas crecen 6.8% a 2030, las toneladas solo 1.9%: los autos (83% del tonelaje) ya no crecen y las motos (+12% anual) usan llantas ligeras.
 - **Supuestos de conversión** (`data/raw/supuestos_conversion_nfu.csv`): llantas por vehículo, peso de la llanta usada y años entre cambios por clase, con fuente (MMA Chile/Amphos21 2017, SEDEMA 2018, Manitoba 2022). Sensibilidad 2030: 56 mil t (conservador) a 115 mil t (alto).
 - **Modelo:** Gradient Boosting sobre el crecimiento anual (Δlog) por alcaldía y clase, con validación de origen móvil. En la prueba 2023-2025: WAPE ponderado por NFU 1.69%, error del total de NFU 0.75%, MAPE promedio por serie 3.18% (mejor referencia, deriva de 3 años: 1.97%, 0.78% y 5.32%).
-- **Decisión:** 2, 3 o 4 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030 (con chip fino la utilización pasa de 90%).
+- **Decisión:** 2, 3 o 5 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030. Con chip fino, 4 máquinas cubren la demanda pero al 99%, así que se recomienda una quinta.
 
 ## Mapa de CRISP-DM
 | Fase | Dónde |

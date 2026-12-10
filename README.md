@@ -13,6 +13,23 @@ notebooks/         01_comprension_datos_eda.ipynb  (fase 2: estructura, calidad 
 figuras/           gráficas exportadas por los notebooks
 ```
 
+## Resultados principales
+- **Demanda:** la CDMX genera ~101 mil t de NFU en 2025 (4.99 M de llantas) y ~102.4 mil t en 2030 (banda ~80%: 95-111 mil t). Las llantas crecen 3.5% a 2030, las toneladas solo 1%: los autos (90% del tonelaje) ya no crecen y las motos (+12% anual) usan llantas ligeras.
+- **Modelo:** Gradient Boosting sobre el crecimiento anual (Δlog) por alcaldía y clase, con validación de origen móvil. En la prueba 2023-2025: WAPE ponderado por llantas 1.57%, error del total de NFU 0.87%, MAPE promedio por serie 3.18% (mejor referencia, deriva de 3 años: 1.73%, 0.91% y 5.32%).
+- **Decisión:** 2, 4 o 6 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030.
+
+## Mapa de CRISP-DM
+| Fase | Dónde |
+|---|---|
+| 1 · Comprensión del negocio | Reporte |
+| 2 · Comprensión de los datos | `notebooks/01_comprension_datos_eda.ipynb` |
+| 3 · Preparación | `notebooks/02_preparacion_modelado.ipynb` (sección Fase 3) |
+| 4 · Modelado | `notebooks/02_preparacion_modelado.ipynb` (sección Fase 4) |
+| 5 · Evaluación | `notebooks/02_preparacion_modelado.ipynb` (prueba 2023-2025 y pronóstico) y reporte |
+| 6 · Despliegue | Reporte |
+
+Semilla fija (42): al volver a correr los notebooks se obtienen las mismas métricas y el mismo pronóstico.
+
 ## Reproducir
 ```bash
 pip install -r requirements.txt

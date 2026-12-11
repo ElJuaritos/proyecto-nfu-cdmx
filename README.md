@@ -14,6 +14,8 @@ figuras/           gráficas exportadas por los notebooks
 reporte/           Reporte_final_NFU_CDMX.docx (reporte final con las 6 fases de CRISP-DM)
 ```
 
+**Reporte final:** [reporte/Reporte_final_NFU_CDMX.docx](reporte/Reporte_final_NFU_CDMX.docx)
+
 ## Resultados principales
 - **Demanda:** la CDMX genera ~74 mil t de NFU en 2025 (7.6 M de llantas) y ~75.5 mil t en 2030 (banda ~80% del pronóstico: 70-82 mil t). Las llantas crecen 6.8% a 2030, las toneladas solo 1.9%: los autos (83% del tonelaje) ya no crecen y las motos (+12% anual) usan llantas ligeras.
 - **Supuestos de conversión** (`data/raw/supuestos_conversion_nfu.csv`): llantas por vehículo, peso de la llanta usada y años entre cambios por clase, con fuente (MMA Chile/Amphos21 2017, SEDEMA 2018, Manitoba 2022). Sensibilidad 2030: 56 mil t (conservador) a 115 mil t (alto).

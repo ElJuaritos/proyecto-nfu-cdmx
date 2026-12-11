@@ -1,12 +1,16 @@
-categoria,rubro,tipo_gasto,frecuencia,costo_mensual_mxn,escala_con_horas,nota
-Insumos y lubricantes,Diésel,Variable,Diario,150000,si,"Se supone 4,800 L/mes (160 h x 30 L/h); los $150,000 implican ~$31.25/L"
-Insumos y lubricantes,Aceite de motor,Variable,Por horas (cada 250-500 h),8000,si,Incluye filtro de aceite prorrateado al mes
-Insumos y lubricantes,Anticongelante / refrigerante,Variable,Mensual / por cambio,800,si,Reposición y top-ups
-Insumos y lubricantes,Lubricante / grasa para engrase general,Variable,Semanal,1500,si,"Chumaceras, bisagras, pasadores"
-Insumos y lubricantes,Líquido de frenos,Variable,Por cambio (anual aprox.),300,si,Captura recortada: puede haber filas entre grasa y líquido de frenos
-Refacciones de desgaste,Cuchillas y contracuchillas del rotor,Variable,Según horas / dureza del material,15000,si,
-Refacciones de desgaste,"Filtros (aire, aceite, combustible, hidráulico)",Variable,Por horas de servicio,4500,si,
-Refacciones de desgaste,Aceite hidráulico,Variable,Por cambio (semestral/anual),8000,si,Captura recortada: puede haber filas entre aceite hidráulico y herramienta
-Refacciones de desgaste,Herramienta,Fijo,Mensual,1200,no,Reposición de herramienta
-Mano de obra y soporte técnico,Operador,Variable,Mensual,20000,no,
-Mano de obra y soporte técnico,Ayudante,Fijo,Anual,12000,no,"Supuesto: $12,000 mensuales (la tabla original decía frecuencia Anual)"
+categoria,rubro,calculo,nueva_mxn_mes,seminueva_mxn_mes,nota
+Insumos y lubricantes,Diésel de la trituradora,20 L/h x 207 h x MXN 27/L,111600,111600,Precio promedio del diésel de Profeco (oct. 2026); 207 h/mes = 10 h x 248 días / 12
+Insumos y lubricantes,AdBlue (DEF),~3% del diésel a MXN 18/L,2200,2200,El motor diésel de la trituradora lo usa
+Insumos y lubricantes,Aceite de motor,Cambio cada 250-500 h con filtro,8000,8000,Prorrateado al mes
+Insumos y lubricantes,Aceite hidráulico,Cambio semestral o anual,8000,8000,Prorrateado al mes
+Insumos y lubricantes,"Filtros (aire, aceite, combustible, hidráulico)",Según horas de servicio,4500,4500,
+Insumos y lubricantes,Anticongelante,Reposición,800,800,
+Insumos y lubricantes,Grasa,"Chumaceras, bisagras y pasadores, cada semana",1500,1500,
+Refacciones de desgaste,Cuchillas y contracuchillas,Según horas y dureza del material,15000,15000,
+Refacciones de desgaste,Herramienta,Reposición,1200,1200,
+Mano de obra,Operador de la trituradora,Sueldo mensual,20000,20000,
+Mano de obra,Ayudante,Sueldo mensual,12000,12000,"Salario mínimo 2027: MXN 10,589 (Expansión)"
+Alimentación de la máquina,Diésel del cargador,6 L/h x 207 h x MXN 27/L,33500,33500,Cargador frontal usado y propio que mete las llantas a la tolva
+Alimentación de la máquina,Operador del cargador,Sueldo mensual,12000,12000,
+Diferencia nueva vs seminueva,Mantenimiento correctivo (reserva),La seminueva no tiene garantía y trae más horas: se reserva el triple,10000,30000,
+Diferencia nueva vs seminueva,Seguro del equipo,1% del valor de la máquina al año,21000,9500,Valor = punto medio del rango de precio

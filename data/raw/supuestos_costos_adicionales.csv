@@ -1,4 +1,7 @@
 rubro,supuesto,valor,unidad,nota
 Gastos fijos y administrativos,15% sobre el costo de operación de las trituradoras,0.15,fracción,"SUPUESTO del equipo: administración, seguros, servicios y vigilancia"
-Terreno (renta de nave industrial),1000 m2 por trituradora a MXN 100/m2 al mes,100000,MXN por trituradora al mes,SUPUESTO aproximado; incluye patio de acopio y almacén de chip
-Acopio y transporte,Recolección en llanteras y traslado a planta,400,MXN por tonelada,SUPUESTO aproximado; depende de la red de acopio y la distancia
+Terreno (renta de nave industrial),1000 m2 por trituradora a MXN 100/m2 al mes,100000,MXN por trituradora al mes,SUPUESTO aproximado; incluye patio de recepción y almacén de chip
+Precio nueva (punto medio),Punto medio de MXN 21.6-28.8 M,25.2,M MXN por trituradora,Estudio de trituración; 18 MXN/USD; sin importación ni flete
+Precio seminueva (punto medio),Punto medio de MXN 8.1-14.8 M,11.45,M MXN por trituradora,Estudio de trituración; 18 MXN/USD; sin importación ni flete
+Reventa nueva en 2031,50% del precio de compra,0.50,fracción,SUPUESTO del equipo
+Reventa seminueva en 2031,40% del precio de compra,0.40,fracción,SUPUESTO del equipo

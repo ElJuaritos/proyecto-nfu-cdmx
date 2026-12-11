@@ -11,6 +11,7 @@ src/               descargar_vmrc.py: descarga los datos abiertos de INEGI y fil
 notebooks/         01_comprension_datos_eda.ipynb  (fase 2: estructura, calidad y EDA; NFU, toneladas y trituradoras 2025)
                    02_preparacion_modelado.ipynb   (fases 3 y 4: variables, modelos, validación temporal y pronóstico 2026-2030)
 figuras/           gráficas exportadas por los notebooks
+reporte/           Reporte_final_NFU_CDMX.docx (reporte final con las 6 fases de CRISP-DM)
 ```
 
 ## Resultados principales
@@ -18,16 +19,17 @@ figuras/           gráficas exportadas por los notebooks
 - **Supuestos de conversión** (`data/raw/supuestos_conversion_nfu.csv`): llantas por vehículo, peso de la llanta usada y años entre cambios por clase, con fuente (MMA Chile/Amphos21 2017, SEDEMA 2018, Manitoba 2022). Sensibilidad 2030: 56 mil t (conservador) a 115 mil t (alto).
 - **Modelo:** Gradient Boosting sobre el crecimiento anual (Δlog) por alcaldía y clase, con validación de origen móvil. En la prueba 2023-2025: WAPE ponderado por NFU 1.69%, error del total de NFU 0.75%, MAPE promedio por serie 3.18% (mejor referencia, deriva de 3 años: 1.97%, 0.78% y 5.32%).
 - **Decisión:** 2, 3 o 5 trituradoras (10 h/día) según el chip que acepte la cementera; la capacidad alcanza hasta 2030. Con chip fino, 4 máquinas cubren la demanda pero al 99%, así que se recomienda una quinta.
+- **Costos (contexto de negocio):** con máquinas seminuevas, ~MXN 3.2 M al año de operación por máquina y ~MXN 10 / 15 / 25 M al año en total con gastos fijos y terreno (`data/raw/costos_operacion_trituradora.csv`, `supuestos_costos_adicionales.csv`). La recolección de llantas la hace el gobierno (campañas tipo llantatón) y no se incluye.
 
 ## Mapa de CRISP-DM
 | Fase | Dónde |
 |---|---|
-| 1 · Comprensión del negocio | Reporte |
+| 1 · Comprensión del negocio | Reporte (resumen al inicio del notebook 01) |
 | 2 · Comprensión de los datos | `notebooks/01_comprension_datos_eda.ipynb` |
 | 3 · Preparación | `notebooks/02_preparacion_modelado.ipynb` (sección Fase 3) |
 | 4 · Modelado | `notebooks/02_preparacion_modelado.ipynb` (sección Fase 4) |
-| 5 · Evaluación | `notebooks/02_preparacion_modelado.ipynb` (prueba 2023-2025 y pronóstico) y reporte |
-| 6 · Despliegue | Reporte |
+| 5 · Evaluación | `notebooks/02_preparacion_modelado.ipynb` (prueba 2023-2025, pronóstico y validación de negocio) y reporte |
+| 6 · Despliegue | Reporte (resumen al final del notebook 02; costos en el notebook 01) |
 
 Semilla fija (42): al volver a correr los notebooks se obtienen las mismas métricas y el mismo pronóstico.
 
